@@ -8,6 +8,8 @@ permalink: /talks/
 
 **Invited talks**<br>	
   
+* "Cohabitability”, *Mycorrhizomatic workshop*, University of Rostock, Germany, 12-14 November 2026. <br>
+
 * “Telling Stories Otherwise: Ecological Grand Narratives and the Role of Art”, *Territories of Uncertainty: Art in an Era of Permanent Crisis*, Academy of Performing Arts in Prague (AMU), 6 November 2026. (Keynote) <br>
 
 * "A Return to Grand Narratives: Repetition and Reclaiming in a Time of Ecological Crises”, *The Legacy of Jacques Derrida: The Politics and Poetics of Return*, University of Silesia in Katowice, Poland, 28-30 September 2026. <br>

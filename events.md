@@ -9,7 +9,7 @@ I have organised a number of international workshops and conferences in contempo
 
 **Co-organizer of an international conference in contemporary philosophy**<br>
 
-“Bruno Latour in Central and Eastern Europe” (co-organized with Alexandru Matei and Thomas Buhler), CEFRES, Prague, 30th September-1st October 2027. Call for papers here <br>
+“Bruno Latour in Central and Eastern Europe” (co-organized with Alexandru Matei and Thomas Buhler), CEFRES, Prague, 30th September-1st October 2027. Call for papers <a href="../articles/CETE-P_CfP_Cohabitability_FINAL.pdf" taget="_blank">here<a/><br>
 
 **Co-organiser of the Visegrad Environmental Philosophy Summer School (VEPSS) (2025, 2026)** <br>
 
